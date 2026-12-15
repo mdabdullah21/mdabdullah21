@@ -15,6 +15,7 @@ WordPress · Shopify · Webflow · PHP · JavaScript · HTML · CSS · Project M
 
 ## Featured projects
 - [Portfolio](https://mdabdullah21.github.io/Md_Abdullah_Portfolio_) — my portfolio website
+- [nexora-ai](https://github.com/mdabdullah21/nexora-ai) — Enterprise Operations Management Platform (Laravel)
 - [Telegram_Group_Manager](https://github.com/mdabdullah21/Telegram_Group_Manager) — Telegram group management project
 - [qriyo-qr-generator](https://github.com/mdabdullah21/qriyo-qr-generator) — free online QR code generator
 - [kittovia](https://github.com/mdabdullah21/kittovia) — pet products project for US & UK markets
