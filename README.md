@@ -15,9 +15,9 @@ WordPress · Shopify · Webflow · PHP · JavaScript · HTML · CSS · Project M
 
 ## Featured projects
 - [Portfolio](https://mdabdullah21.github.io/Md_Abdullah_Portfolio_) — my portfolio website
-- [home_aanur](https://github.com/mdabdullah21/home_aanur) — Aanur digital product studio WordPress theme
-- [nymia-wp-theme](https://github.com/mdabdullah21/nymia-wp-theme) — Nymia WordPress marketplace theme
+- [Telegram_Group_Manager](https://github.com/mdabdullah21/Telegram_Group_Manager) — Telegram group management project
 - [qriyo-qr-generator](https://github.com/mdabdullah21/qriyo-qr-generator) — free online QR code generator
+- [kittovia](https://github.com/mdabdullah21/kittovia) — pet products project for US & UK markets
 
 ## Connect with me
 - LinkedIn: https://www.linkedin.com/in/md-abdullah-bd21
